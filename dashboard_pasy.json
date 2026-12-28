@@ -1,0 +1,19 @@
+{
+ "Światło z zewnątrz": [
+  8
+ ],
+ "Temperatura (DS18B20, cyfrowy)": [
+  3
+ ],
+ "Widmo AS7341 (cyfrowy)": [
+  8
+ ],
+ "Czujnik mętności": [
+  1
+ ],
+ "Czujnik pH": [
+  1,
+  2,
+  3
+ ]
+}
