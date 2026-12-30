@@ -177,9 +177,9 @@ CAL_PH = [4.01, 7.00, 9.21]
 PH_COEFFS = np.polyfit(CAL_V, CAL_PH, 2)
  
 # kalibracja mętności: Chlorella, rozcieńczenia 0-100 (napięcie z AIN0 i OD ze spektrofotometru)
-ALGAE_CAL_V = [3.8322, 3.7932, 3.7881, 3.5582, 3.4521, 3.3463, 3.0840, 2.8556, 2.6601]
-ALGAE_CAL_OD680 = [0.000, 0.195, 0.358, 0.805, 1.129, 1.429, 2.062, 2.651, 3.133]
-ALGAE_CAL_OD750 = [0.000, 0.165, 0.296, 0.625, 0.835, 0.992, 1.273, 1.476, 1.601]
+ALGAE_CAL_V = [3.8322, 3.7881, 3.5582, 3.4521, 3.3463, 3.0840, 2.8556, 2.6601]
+ALGAE_CAL_OD680 = [0.000, 0.358, 0.805, 1.129, 1.429, 2.062, 2.651, 3.133]
+ALGAE_CAL_OD750 = [0.000, 0.296, 0.625, 0.835, 0.992, 1.273, 1.476, 1.601]
 OD680_COEFFS = np.polyfit(ALGAE_CAL_V, ALGAE_CAL_OD680, 1)   # prosta
 OD750_COEFFS = np.polyfit(ALGAE_CAL_V, ALGAE_CAL_OD750, 2)   # parabola (OD750 się wypłaszcza)
 NTU_COEFFS = [-1120.4, 5742.3, -4352.9]                      # wzór producenta (DFRobot SEN0189)
@@ -1044,4 +1044,3 @@ finally:
     worker.join(timeout=3)
     co2_worker.join(timeout=2)
     shutdown()
- 
